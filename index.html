@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio - Programmer, Data Scientist, Self-Taught Developer">
+    <title>Nacho | Portfolio</title>
+
+    <!-- Google Fonts - Space Grotesk (bold, modern sans-serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Ambient Background -->
+    <div id="ambient-background" class="gradient-0"></div>
+
+    <!-- Fixed Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                <span class="theme-icon">◐</span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#hero" class="active">Hello</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#work">Work</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Horizontal Scroll Container -->
+    <div class="horizontal-scroll-container" id="scrollContainer">
+
+        <!-- Section 1: Hero -->
+        <section class="panel hero" id="hero">
+            <div class="hero-content">
+                <p class="hero-intro">Hello, I'm</p>
+                <h1 class="hero-name" id="heroName">
+                    <span class="name-text">Nacho </span>
+                </h1>
+                <p class="hero-tagline">
+                    A passionate <span class="keyword keyword-blue">Programmer</span>,
+                    <span class="keyword keyword-green">Data Scientist</span> &
+                    <span class="keyword keyword-orange">Self-Taught Developer</span>
+                </p>
+                <div class="scroll-hint">
+                    <span>Scroll to explore</span>
+                    <div class="scroll-arrow">→</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: About -->
+        <section class="panel about" id="about">
+            <div class="panel-content">
+                <h2 class="section-title">
+                    <span class="title-label">01</span>
+                    About <span class="keyword keyword-blue">Me</span>
+                </h2>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p class="large-text">
+                            I'm a self-taught developer with a passion for
+                            <span class="keyword keyword-green">problem-solving</span>
+                            and building things that matter.
+                        </p>
+                        <p>
+                            My journey started with curiosity and grew into expertise
+                            across programming, data analysis, and software engineering.
+                            I believe in continuous learning and pushing boundaries.
+                        </p>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">5+</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Projects</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Education -->
+        <section class="panel education" id="education">
+            <div class="panel-content">
+                <h2 class="section-title">
+                    <span class="title-label">02</span>
+                    <span class="keyword keyword-orange">Education</span>
+                </h2>
+                <div class="timeline-modern">
+                    <div class="timeline-item">
+                        <span class="year">2025—2029</span>
+                        <h3>Bachelor's in Data Science</h3>
+                        <p>Pontificia Universidad Javeriana</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="year">2024</span>
+                        <h3>CS50's Introduction to Computer Science</h3>
+                        <p>Harvard CS50</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="year">2021</span>
+                        <h3>UX/UI Design</h3>
+                        <p>Codecademy</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Work/Projects -->
+        <section class="panel work" id="work">
+            <div class="panel-content">
+                <h2 class="section-title">
+                    <span class="title-label">03</span>
+                    Selected <span class="keyword keyword-blue">Work</span>
+                </h2>
+                <div class="projects-list">
+                    <article class="project-item">
+                        <span class="project-number">01</span>
+                        <div class="project-info">
+                            <h3>E-Commerce Platform</h3>
+                            <p>Full-stack application with <span class="keyword keyword-green">React</span> & Node.js
+                            </p>
+                        </div>
+                        <span class="project-arrow">↗</span>
+                    </article>
+                    <article class="project-item">
+                        <span class="project-number">02</span>
+                        <div class="project-info">
+                            <h3>Data Analytics Dashboard</h3>
+                            <p>Real-time visualization with <span class="keyword keyword-orange">Python</span> & D3.js
+                            </p>
+                        </div>
+                        <span class="project-arrow">↗</span>
+                    </article>
+                    <article class="project-item">
+                        <span class="project-number">03</span>
+                        <div class="project-info">
+                            <h3>Machine Learning Pipeline</h3>
+                            <p>Automated ML workflow with <span class="keyword keyword-blue">TensorFlow</span></p>
+                        </div>
+                        <span class="project-arrow">↗</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Experience -->
+        <section class="panel experience" id="experience">
+            <div class="panel-content">
+                <h2 class="section-title">
+                    <span class="title-label">04</span>
+                    <span class="keyword keyword-green">Experience</span>
+                </h2>
+                <div class="experience-list">
+                    <div class="experience-item">
+                        <div class="exp-header">
+                            <h3>Senior Developer</h3>
+                            <span class="exp-date">2023—Present</span>
+                        </div>
+                        <p class="exp-company">Tech Company</p>
+                        <p>Leading development of core platform features and mentoring junior developers.</p>
+                    </div>
+                    <div class="experience-item">
+                        <div class="exp-header">
+                            <h3>Frontend Developer</h3>
+                            <span class="exp-date">2021—2023</span>
+                        </div>
+                        <p class="exp-company">Digital Agency</p>
+                        <p>Built responsive web applications and implemented CI/CD pipelines.</p>
+                    </div>
+                </div>
+                <a href="#" class="btn-download">
+                    Download CV <span>↓</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Section 6: Contact -->
+        <section class="panel contact" id="contact">
+            <div class="panel-content contact-content">
+                <h2 class="section-title">
+                    <span class="title-label">05</span>
+                    Let's <span class="keyword keyword-orange">Talk</span>
+                </h2>
+                <div class="contact-info">
+                    <a href="mailto:imolano578@gmail.com" class="contact-link">
+                        <span class="contact-label">Email</span>
+                        <span class="contact-value">imolano578@gmail.com</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/luis-ignacio-molano-roa-892224347/" target="_blank"
+                        class="contact-link">
+                        <span class="contact-label">LinkedIn</span>
+                        <span class="contact-value">Luis Ignacio Molano</span>
+                    </a>
+                    <a href="https://github.com/NachoMolano" target="_blank" class="contact-link">
+                        <span class="contact-label">GitHub</span>
+                        <span class="contact-value">@NachoMolano</span>
+                    </a>
+                </div>
+                <p class="copyright">© 2025 Nacho </p>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Progress indicator -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Vertical scroll hint -->
+    <div class="vertical-scroll-hint" id="verticalScrollHint">
+        <span>Scroll down</span>
+        <div class="arrow-down">↓</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
